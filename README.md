@@ -1,2 +1,1 @@
-# AutoPolar
-An optimization on polar code decoding based on IR and searching algorithms.
+Equivalent Acceleration and Frame Error Recovery for CA-SCL Polar Code List Decoding. See final report in `docs` .
